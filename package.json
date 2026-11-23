@@ -1,0 +1,18 @@
+{
+  "name": "pi-arc-judge-lite",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "A light judge for pi on a local model: pauses a command that would delete or overwrite the user's files (once, with the facts), and sends the model back to check its work before it hands back.",
+  "keywords": [
+    "pi-package"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./judge-lite.ts"
+    ]
+  }
+}
