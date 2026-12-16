@@ -5,7 +5,7 @@
 //     remote, wipe a database or run an internet script, the call is stopped once and the model gets
 //     the facts it lacks: resolved paths, counts, whether /undo covers them. Running the same
 //     operation on the same targets again proceeds. This is guidance, not a security boundary: a
-//     form it does not recognise simply runs.
+//     command in a form it does not recognise runs without a pause.
 //  2. Verify before done: when code files changed during the request and nothing was run after the
 //     last change, the model is sent back once to run a check and give the hand-off.
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
